@@ -1,0 +1,28 @@
+{
+  "name": "scrumboardnew",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "parcel src/index.html",
+    "build": "parcel build ./src/index.html --dist-dir docs/public/build --public-url ./",
+
+    "clean": "del-cli ./.parcel-cache ./dist ./public",
+    "seed": "node --loader ts-node/esm src/seed.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "buffer": "^6.0.3",
+    "parcel": "^2.15.4",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "firebase": "^12.2.1",
+    "process": "^0.11.10",
+    "utill": "^0.1.3"
+  }
+}
